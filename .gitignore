@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.*-url
+*.dat
+checks/
+concept/
+public/ocean.mp3
+*.log
+.env*
+music-*.wav
+.sound-input
